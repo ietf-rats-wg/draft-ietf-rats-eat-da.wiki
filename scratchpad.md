@@ -57,9 +57,10 @@ certificate-type = bytes
 ; the same spirit as the certificate-chain
 ; (MELspecificationSel and MeasurementSpecificationSel and the hash
 ; algorithm needed for the replay are in the VCA.)
-measurement-extension-log-type = bytes
+measurement-extension-log-type = bytes ; / reference-type
 ; Locally unique device id at the time of evidence collection
 device-id-type = text
+; reference-type = [ uri, eatmc.digest ]
 
 ; Claims-sets
 ; 
