@@ -1,38 +1,4 @@
-Mathieu's original proposal:
-
-```
-spdm-measurements = {
-  spdm-measurement-artefacts
-}
-
-spdm-measurement-artefacts //= (
-  &(extracted-measurements: 3809) => spdm-extracted-measurements
-  ? &(signature: 3811) => spdm-signature
-)
-
-spdm-measurement-artefacts //= (
-  &(raw-measurements: 3810) => spdm-raw-measurements
-  ? &(signature: 3811) => spdm-signature
-)
-
-spdm-measurement-artefacts //= (
-  &(extracted-measurements: 3809) => spdm-extracted-measurements
-  &(raw-measurements: 3810) => spdm-raw-measurements
-  ? &(signature: 3811) => spdm-signature
-)
-
-spdm-extracted-measurements = {
-  + block-id => spdm-measurement
-}
-
-block-id = 1..239
-
-spdm-raw-measurements = {
-  "IL1" => bytes
-}
-```
-
-Thomas's counter proposal:
+agreed CDDL to present at IETF 127
 
 ```
 start = spdm-raw-claims /
